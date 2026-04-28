@@ -38,7 +38,7 @@ O objetivo é substituir testes manuais de ping por uma rotina padronizada, rast
 Modo recomendado para rotina operacional. Ele retorna um objeto estruturado com alvo, status, latência média, data da verificação, modo de execução e erro, caso exista.
 
 ```powershell
-./src/NetworkAnalyzer.ps1 -InputFile ./examples/computadores.txt -Mode Professional
+powershell -ExecutionPolicy Bypass -File NetworkAnalyzer.ps1 -InputFile computadores.txt
 ```
 
 ### 2. Flash
